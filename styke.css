@@ -1,0 +1,23 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+.main{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: auto;
+    gap: 5px,5px ;
+    background-image: linear-gradient(90deg,#020024 , #090979 , #00D4FF);
+}
+.logo img{
+    width: 50px ;
+}
+.acces ul{
+list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: auto;
+    gap: 10px  ;
+}
